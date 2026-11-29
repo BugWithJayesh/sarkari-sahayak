@@ -1,0 +1,413 @@
+{
+  "code": "en",
+  "langName": "English",
+  "voiceLang": "en-IN",
+  "greeting": "Namaste! I am Sarkari Sahayak. Which certificate or card do you want to make? Tap the big mic button and speak.",
+  "homeTitle": "Namaste! Which government service do you need?",
+  "homeSub": "Tap the big mic button and speak, or type below. You can mix Hindi and English.",
+  "micLabel": "Tap to speak",
+  "micListening": "Listening...",
+  "micAllow": "Allow the microphone — tap Allow above",
+  "micAgain": "Listening again, please speak...",
+  "micNetwork": "Internet is slow, the mic did not work. Tap again or type below.",
+  "micHelpTitle": "The mic did not start — no problem",
+  "micHelpDenied": "The phone or computer has blocked the microphone.",
+  "micHelpNoDevice": "No microphone was found on this device.",
+  "micHelpInsecure": "The mic needs a secure (https) link. This page is open on http.",
+  "micHelpOffline": "There is no internet. The mic needs internet to hear you.",
+  "micHelpUnsupported": "This browser cannot listen. Open the app in Chrome.",
+  "micHelpNetwork": "The internet is slow, your voice did not reach us.",
+  "micHelpNoSpeech": "No voice was caught. Try again in a quieter place.",
+  "micHelpSteps": [
+    "Tap the 🔒 lock icon next to the address.",
+    "Tap Permissions → Microphone → Allow.",
+    "Phone: Settings → Apps → Chrome → Permissions → Microphone → On."
+  ],
+  "micHelpRetry": "Try the mic again",
+  "micHelpPick": "Pick from the list",
+  "micHelpClose": "Close",
+  "micPickHint": "Choose your need from the list below — no typing needed.",
+  "micUnsupported": "The mic is not available in this browser. Type below to search, everything still works.",
+  "searchPlaceholder": "e.g. What documents are needed for an OBC certificate in Madhya Pradesh?",
+  "searchBtn": "Search",
+  "popularTitle": "Popular services",
+  "stateLabel": "My state",
+  "confirmTitle": "Is this correct?",
+  "confirmHeard": "You said",
+  "yes": "Yes, correct",
+  "edit": "Change",
+  "speakBtn": "🔊 Listen",
+  "resetBtn": "↺ Start over",
+  "backBtn": "← Back",
+  "guessesTitle": "Did you mean one of these?",
+  "noMatch": "I could not understand. Pick below or say it again.",
+  "noSpeech": "I did not hear anything. Please speak again or type below.",
+  "permissionDenied": "Microphone permission was denied. Type below to search, everything still works.",
+  "typedFallback": "You can also type your question below.",
+  "whatIs": "What is it",
+  "whoCan": "Who can apply",
+  "docsTitle": "Documents checklist",
+  "steps": "Online steps, one by one",
+  "link": "Direct official link",
+  "offline": "Visit the nearest service centre (CSC, Lok Seva Kendra, e-Mitra, Sewa Kendra or e-Seva) or the {office}. Carry Aadhaar and address proof, apply there and keep the receipt.",
+  "fee": "Approximate fee",
+  "time": "Approximate time",
+  "stateDiff": "In {state}, this work is done on {portalName} or at the nearest service centre. The certificate is issued by the {office}. Your documents are verified there before the certificate is approved.",
+  "reject": "Common reasons for rejection",
+  "status": "Open {portalName} ({portalUrl}), enter your application number and see the status. If it says send back, upload only the document that was asked for.",
+  "troubleLabel": "If the website does not open",
+  "formTips": "Check these before filling the form",
+  "disclaimer": "This is only a guide. Submit your application only on the official website. We do not fill any form and we do not take money.",
+  "officialWarn": "This will open the official government website. The form is filled there, not here.",
+  "officialBtn": "Open official link",
+  "checklistBtn": "Make a checklist",
+  "statusBtn": "How do I check status?",
+  "selectTitle": "Choose services for your checklist",
+  "selectHint": "Pick one or more services. Their documents will be merged into one list.",
+  "makeChecklist": "Show merged checklist",
+  "checklistTitle": "Document checklist",
+  "copyBtn": "Copy checklist",
+  "copied": "Checklist copied.",
+  "statusTitle": "Status check",
+  "docsSpeech": "For {service} in {state}, you need these documents: {docs}.",
+  "confirmSpeech": "You said — {state}, {service}. Is that correct?",
+  "selectSpeech": "Which services do you need? Pick them and I will merge the checklist.",
+  "checklistSpeech": "Your checklist: {docs}.",
+  "scholarshipName": "Scholarship",
+  "partialNote": "",
+  "voiceLabel": "Voice",
+  "voiceFemale": "Female voice",
+  "voiceMale": "Male voice",
+  "free": "Free",
+  "days": "days",
+  "approxFee": "approx.",
+  "portalLabel": "Official portal",
+  "officeLabel": "Office that issues it",
+  "docWord": "documents",
+  "statusSteps": [
+    "Open the official portal",
+    "Enter your application number or mobile number",
+    "Check the current status"
+  ],
+  "serviceNames": {
+    "birth": "Birth Certificate",
+    "caste_obc": "Caste Certificate (OBC)",
+    "caste_sc": "Caste Certificate (SC)",
+    "caste_st": "Caste Certificate (ST)",
+    "income": "Income Certificate",
+    "domicile": "Domicile Certificate",
+    "ews": "EWS Certificate",
+    "voter": "Voter ID Card",
+    "marriage": "Marriage Certificate",
+    "death": "Death Certificate",
+    "scholarship": "Scholarship",
+    "job": "Government Job Vacancy",
+    "pension": "Old Age / Widow Pension",
+    "ration": "Ration Card"
+  },
+  "docs": {
+    "aadhaar": "Aadhaar card",
+    "photo": "Passport-size photo (2 copies)",
+    "address_proof": "Address proof (electricity bill, ration card or rent agreement)",
+    "ration_card": "Ration card",
+    "mobile": "Mobile number linked to Aadhaar",
+    "birth_slip": "Hospital birth slip or discharge card",
+    "parents_aadhaar": "Aadhaar card of mother and father",
+    "marriage_proof": "Parents' marriage proof (if asked)",
+    "affidavit": "Affidavit (notarised)",
+    "school_cert": "School certificate or 10th-12th marksheet",
+    "old_caste_cert": "Old caste certificate of father or family",
+    "school_caste": "School leaving certificate showing caste",
+    "self_declaration": "Self-declaration (signed)",
+    "non_creamy": "Non-Creamy Layer declaration (current year)",
+    "revenue_record": "Old revenue or land record showing caste",
+    "salary_proof": "Salary slip, Form 16 or income tax return",
+    "income_self": "Self-declaration of family income",
+    "patwari_report": "Income report from patwari or village officer",
+    "bank_passbook": "First page of bank passbook",
+    "parent_domicile": "Parent's domicile certificate (for minors)",
+    "stay_proof": "Proof of stay (voter card or ration card)",
+    "age_proof": "Age proof (birth certificate or 10th marksheet)",
+    "old_voter": "Old voter card or deletion proof",
+    "ews_general_proof": "Proof of General category",
+    "ews_income": "Family income certificate (below 8 lakh)",
+    "land_docs": "Land or property papers (if any)",
+    "samagra_id": "Samagra ID (family ID and member ID)",
+    "family_id": "Family ID",
+    "jan_aadhaar": "Jan Aadhaar card",
+    "panchayat_proof": "Residence proof from panchayat or ward",
+    "delhi_residence": "Proof of living in Delhi",
+    "sewa_receipt": "Sewa Kendra receipt",
+    "application_form": "Filled application form",
+    "form6": "Form 6 (filled online)",
+    "income_cert": "Income certificate (current year)",
+    "bonafide": "Bonafide / school certificate",
+    "witness_aadhaar": "Aadhaar or ID of two witnesses",
+    "death_slip": "Hospital death slip or medical certificate",
+    "deceased_aadhaar": "Aadhaar card of the deceased",
+    "cremation_proof": "Cremation or burial paper",
+    "marksheet": "Marksheet of the last exam passed",
+    "resume": "Bio-data (resume) and photo",
+    "death_cert": "Death certificate of husband or wife (for widow pension)"
+  },
+  "rejection": [
+    "Name or date of birth is spelt differently from Aadhaar",
+    "Scanned document is blurred or cut",
+    "Address proof does not match the address in the form",
+    "A required declaration or affidavit is missing"
+  ],
+  "trouble": "If the website does not open, go to the nearest service centre or the {office}. The same form is accepted there and you get a receipt with an application number.",
+  "services": {
+    "birth": {
+      "whatIs": "A birth certificate proves when, where and to whom you were born. It is needed for school admission, passport, Aadhaar and government jobs.",
+      "whoCan": "The parents or a family member of a child born in that state. After 18 years a person can apply alone.",
+      "steps": [
+        "Open {portal} at {portalUrl}",
+        "Register or log in with your mobile number and Aadhaar",
+        "Fill the birth certificate form with the exact name, date of birth and hospital",
+        "Upload the hospital birth slip, parents' Aadhaar and address proof",
+        "Pay the fee online, note the application number and keep checking status",
+        "When approved, download the certificate or get a print from the service centre"
+      ],
+      "tips": [
+        "Match the spelling of the name with Aadhaar and school records. One wrong letter can get the form rejected.",
+        "Write the date of birth from the hospital slip, never from memory.",
+        "For registration after one year, get an affidavit and late birth record made first."
+      ]
+    },
+    "caste_obc": {
+      "whatIs": "An OBC caste certificate proves that you belong to the state's Other Backward Class list. It gives reservation in education, scholarships and several government schemes.",
+      "whoCan": "A resident of that state whose caste is in the state OBC list. It is easier for children of a family that already has a caste certificate.",
+      "steps": [
+        "Open {portal} at {portalUrl}",
+        "Register or log in with your mobile number and Aadhaar",
+        "Fill the OBC caste certificate form using the caste name exactly as in the state list",
+        "Upload Aadhaar, photo, address proof, old caste certificate and self-declaration",
+        "Fill the Non-Creamy Layer declaration for the current financial year",
+        "Pay the fee, note the application number and track it until {office} verifies",
+        "Download and keep printed copies after approval"
+      ],
+      "tips": [
+        "Write the caste name exactly as it appears in the state OBC list. A different spelling gets the form rejected.",
+        "Find your father's or family's old caste certificate first; proof is hard without it.",
+        "Check the Non-Creamy Layer date and income limit, otherwise the certificate is valid for one year only."
+      ]
+    },
+    "caste_sc": {
+      "whatIs": "An SC caste certificate proves that you belong to a Scheduled Caste. It gives reservation in education, post-matric scholarship, fee waiver and government jobs.",
+      "whoCan": "A resident of that state whose caste is in the state Scheduled Caste list. An old family caste certificate or revenue record works as proof.",
+      "steps": [
+        "Open {portal} at {portalUrl}",
+        "Register or log in with your mobile number and Aadhaar",
+        "Fill the SC caste certificate form using the caste name from the state list",
+        "Upload Aadhaar, photo, address proof, old caste certificate or revenue record",
+        "Fill the self-declaration and verify your mobile number",
+        "Pay the fee, note the application number and track it until {office} verifies",
+        "Download and keep two or three printed copies after approval"
+      ],
+      "tips": [
+        "Use the caste name exactly as written in the state SC list, not the local name.",
+        "If there is no old caste certificate, attach a copy of land or revenue records in your father's or grandfather's name.",
+        "A school leaving certificate that mentions caste is the strongest proof."
+      ]
+    },
+    "caste_st": {
+      "whatIs": "An ST caste certificate proves that you belong to a Scheduled Tribe. It gives reservation in education, scholarships, hostels and government jobs.",
+      "whoCan": "A resident of that state whose caste is in the state Scheduled Tribe list. Proof can also be built from old family records.",
+      "steps": [
+        "Open {portal} at {portalUrl}",
+        "Register or log in with your mobile number and Aadhaar",
+        "Fill the ST caste certificate form using the caste name from the state list",
+        "Upload Aadhaar, photo, address proof, old caste certificate or revenue record",
+        "Fill the self-declaration and verify your mobile number",
+        "Pay the fee, note the application number and track it until {office} verifies",
+        "Download and keep printed copies after approval"
+      ],
+      "tips": [
+        "Write the caste name exactly as in the state ST list, not the local name.",
+        "Old caste certificate or a land revenue record that mentions caste is the most important proof.",
+        "In tribal areas a panchayat or patwari report may also be asked for, so keep it ready."
+      ]
+    },
+    "income": {
+      "whatIs": "An income certificate states your family's yearly income. It is required for scholarships, EWS, fee waiver, ration card and many government schemes.",
+      "whoCan": "A resident of that state who needs to declare family income. Students show parents' income, earners show their own.",
+      "steps": [
+        "Open {portal} at {portalUrl}",
+        "Register or log in with your mobile number and Aadhaar",
+        "Fill the income certificate form with the financial year and every income source",
+        "Upload Aadhaar, photo, address proof and income proof",
+        "Fill the self-declaration covering farming, shop, salary and daily wages",
+        "Pay the fee, note the application number and get verification done by {office}",
+        "Download the certificate after approval"
+      ],
+      "tips": [
+        "Choose the correct financial year. A certificate for the wrong year is not accepted.",
+        "Add salary, farming, shop, rent and wages together. Hiding income can cancel the certificate.",
+        "Write the names of all earning family members in the affidavit."
+      ]
+    },
+    "domicile": {
+      "whatIs": "A domicile certificate proves that you are a permanent resident of that state. It is required for state college admission, state government jobs and state schemes.",
+      "whoCan": "A person who has lived in the state for the required period (often 3 to 15 years). For a minor, a parent's domicile certificate is used.",
+      "steps": [
+        "Open {portal} at {portalUrl}",
+        "Register or log in with your mobile number and Aadhaar",
+        "Fill the domicile form with the correct address and length of stay",
+        "Upload Aadhaar, photo, address proof, school certificate and stay proof",
+        "Fill the self-declaration and verify your mobile number",
+        "Pay the fee, note the application number and get verification done by {office}",
+        "Download the certificate after approval"
+      ],
+      "tips": [
+        "The address must be identical on Aadhaar, electricity bill and school certificate.",
+        "The stay period must meet your state's rule. A shorter period gets the form rejected.",
+        "For a minor, attach the parent's domicile certificate and the birth certificate."
+      ]
+    },
+    "ews": {
+      "whatIs": "An EWS certificate is for General category families whose yearly income is below 8 lakh rupees. It gives the 10 percent EWS reservation in education and government jobs.",
+      "whoCan": "A General category resident whose family income is below 8 lakh a year and whose family does not own more land or property than the limit.",
+      "steps": [
+        "Open {portal} at {portalUrl}",
+        "Register or log in with your mobile number and Aadhaar",
+        "Fill the EWS form with correct income and property details",
+        "Upload Aadhaar, photo, address proof, income certificate and self-declaration",
+        "Fill land or property details if you own any",
+        "Pay the fee, note the application number and get verification done by {office}",
+        "Download the certificate after approval"
+      ],
+      "tips": [
+        "Family income from all sources together must be below 8 lakh a year.",
+        "General category proof is required. SC, ST and OBC applicants cannot apply for EWS.",
+        "Do not hide land or flat details, otherwise the certificate is cancelled."
+      ]
+    },
+    "voter": {
+      "whatIs": "A voter ID card (EPIC) proves that you can vote in elections. It is also the easiest government proof of age and identity.",
+      "whoCan": "An Indian citizen aged 18 or above who lives in that area. Form 6 is used for a new voter.",
+      "steps": [
+        "Open the Voter Service Portal at https://voters.eci.gov.in/",
+        "Log in with your mobile number or create a new account",
+        "Fill Form 6 with exact name, date of birth and address",
+        "Upload photo, age proof and address proof",
+        "After BLO verification the voter card is delivered at home",
+        "Track status with the application number and download the digital voter card"
+      ],
+      "tips": [
+        "Search the voter list first. If your name is already there, do not apply again.",
+        "Write house number, locality and pin code fully, otherwise the BLO returns the form.",
+        "You must be 18. The qualifying dates are 1 January, 1 April, 1 July and 1 October."
+      ]
+    },
+    "marriage": {
+      "whatIs": "A marriage certificate proves that your marriage is recorded in the government register. It is legal proof of the husband-wife relation and is asked for in passport, visa, bank, insurance and property work.",
+      "whoCan": "The couple whose marriage took place in that state, or a close relative. The sooner the marriage is registered after the wedding, the easier it is.",
+      "steps": [
+        "Open the state portal — {portalUrl}",
+        "Fill the marriage registration form with the groom, bride and two witnesses",
+        "Upload Aadhaar, photo, age proof, address proof and the wedding card or photo",
+        "Pay the fee, take an appointment and both of you must visit the registrar office with the witnesses"
+      ],
+      "tips": [
+        "The groom must be 21 and the bride 18 or older — carry age proof.",
+        "Keep the wedding card, photo and both witnesses Aadhaar ready; the certificate is issued only when the witnesses come in person."
+      ]
+    },
+    "death": {
+      "whatIs": "A death certificate records when, where and why a person died. It is needed for insurance, pension, transferring property and bank work.",
+      "whoCan": "Any family member of the deceased, a close relative or the hospital. Registration within 21 days of death is free and simple.",
+      "steps": [
+        "Open the state portal — {portalUrl}",
+        "Fill the death registration form with the name, date and place of death",
+        "Upload the hospital death slip or cremation paper, the deceased Aadhaar and the applicant Aadhaar",
+        "Pay the fee (after 21 days), note the application number and download the certificate"
+      ],
+      "tips": [
+        "Registration is free within 21 days of death; later it needs a fee and an affidavit.",
+        "Match the name and date on the death slip with the Aadhaar — one letter of difference stops the form."
+      ]
+    },
+    "scholarship": {
+      "whatIs": "A scholarship makes the government pay for your studies — fees, books and living money come straight into your bank account. School and college students apply online every year.",
+      "whoCan": "A student of that state whose caste, income or course fits the scholarship rules. Usually the family income must be below two and a half lakh rupees a year.",
+      "steps": [
+        "Open the National Scholarship Portal — {officialUrl}",
+        "Register, then verify the OTP sent to your Aadhaar-linked mobile",
+        "Choose the scholarship and fill your course, school or college and bank details",
+        "Upload income certificate, caste certificate, marksheet, bonafide and bank passbook",
+        "Submit the form, get it verified by the school or college and keep checking the status"
+      ],
+      "tips": [
+        "The bank account must be in your own name and linked to Aadhaar, or the money is returned.",
+        "Use an income certificate of the current financial year; an old one is rejected.",
+        "Finish the college verification before the last date."
+      ]
+    },
+    "job": {
+      "whatIs": "A government job vacancy notice tells you which post is empty, what qualification is needed and the last date to apply. The correct notice is found only on an official website.",
+      "whoCan": "Anyone whose education and age fit that post. Every recruitment has its own qualification, age limit and fee, so read the notice carefully.",
+      "steps": [
+        "Open the National Career Service portal — {officialUrl}",
+        "Choose your state, education and post to see the list of vacancies",
+        "Read the full official notice of the recruitment you want to apply for",
+        "Fill the online form and upload photo, signature, marksheet and certificates",
+        "Pay the fee, save the application number and watch the status for the admit card"
+      ],
+      "tips": [
+        "Apply only on an official website; never pay an agent or a private site.",
+        "Upload the photo and signature in the exact size the notice asks for.",
+        "Check the qualification and age cut-off date before filling the form — the fee is not refunded."
+      ]
+    },
+    "pension": {
+      "whatIs": "A pension is money the government pays every month to the elderly, widows and disabled people. The money comes straight into the bank account.",
+      "whoCan": "A resident of that state whose age, income or condition fits the scheme rules. Usually above 60 years and with family income below the fixed limit.",
+      "steps": [
+        "Open the state portal — {portalUrl}",
+        "Choose the pension scheme — old age, widow or disability pension",
+        "Upload Aadhaar, bank passbook, age proof and income proof",
+        "Submit the form and get verification done by the gram panchayat or ward",
+        "After approval the money comes every month; check the status on the portal"
+      ],
+      "tips": [
+        "The bank account must be active and linked to Aadhaar, or the pension gets stuck.",
+        "Use this year income certificate and match the name spelling in the passbook with Aadhaar."
+      ]
+    },
+    "ration": {
+      "whatIs": "A ration card gives you cheap grain and is also official proof of your family address and income. A new card, adding a name or changing the address all happen through it.",
+      "whoCan": "A family of that state that does not already have a ration card. One family gets only one card, not two.",
+      "steps": [
+        "Open the state portal — {portalUrl}",
+        "Choose the new ration card or correction form",
+        "Fill in every family member, Aadhaar and address proof",
+        "Submit the form and get verification done at the ration shop or food department",
+        "After approval download the card or collect it from the ration shop"
+      ],
+      "tips": [
+        "Add the Aadhaar of every family member; adding a left-out member later is difficult.",
+        "If you already have a card, do not apply for a new one — fill the correction form."
+      ]
+    }
+  },
+  "states": {
+    "Madhya Pradesh": "Madhya Pradesh",
+    "Uttar Pradesh": "Uttar Pradesh",
+    "Bihar": "Bihar",
+    "Gujarat": "Gujarat",
+    "Maharashtra": "Maharashtra",
+    "Rajasthan": "Rajasthan",
+    "Punjab": "Punjab",
+    "Delhi": "Delhi"
+  },
+  "voiceAuto": "Auto (best)",
+  "voiceStudio": "Studio voice",
+  "voiceHindi": "Listen in Hindi",
+  "voiceEnglish": "Listen in English",
+  "voiceOff": "Voice off",
+  "voiceMissing": "This phone has no voice for this language. In Settings → Language & input → Text-to-speech, download this language's voice. Until then you can read the text below.",
+  "nationalDiff": "This service runs on the same government website all over India. Your state portal may also have information, but apply only on the official website.",
+  "nationalOffline": "If the portal does not open, visit a nearby CSC, Lok Seva Kendra, e-Mitra or employment office. They can fill the online form and give you a receipt.",
+  "nationalStatus": "Enter the application number on the official website to see the status. Keep the receipt and the application number safe."
+}

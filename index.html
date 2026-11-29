@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0041ca">
+<meta name="format-detection" content="telephone=no, address=no, email=no">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Sarkari Sahayak — boliye apni bhasha mein, poori kagaz ki list aur sahi sarkari link suniye. 8 states, 14 services, 10 languages.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Sarkari Sahayak">
+<title>Sarkari Sahayak — Sarkari Sewa Guide</title>
+<link rel="stylesheet" href="styles.css?v=17">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="brand" type="button" data-act="home" aria-label="Sarkari Sahayak — home" title="Home">
+    <span class="brandlogo" aria-hidden="true">🇮🇳</span><span class="brandname">Sarkari Sahayak</span>
+  </button>
+  <div class="controls">
+    <button id="helpBtn" class="helpbtn" type="button" aria-label="मदद — ऐप कैसे चलाएँ" title="मदद — ऐप कैसे चलाएँ">❓</button>
+    <button id="voiceToggle" class="helpbtn" type="button" aria-label="आवाज़ चालू/बंद" title="आवाज़ चालू/बंद">🔊</button>
+    <label class="sr-only" for="langSel">Language</label>
+    <select id="langSel" class="langsel" aria-label="Language"></select>
+  </div>
+</header>
+
+<div class="disclaimer" id="disclaimerBar" role="note"></div>
+
+<!-- ================= FIRST-RUN HELP (over the home screen) =================
+     Static text so it appears even while data is still loading. The status
+     chips inside are filled by app.js for THIS device. -->
+<div id="intro" class="intro hidden" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+  <div class="introcard">
+    <div class="introhead">
+      <span class="intrologo" aria-hidden="true">🇮🇳</span>
+      <div class="introheadtext">
+        <h2 id="introTitle">ऐप चलाने से पहले — 8 ज़रूरी बातें</h2>
+        <p class="introsub">How to use · पहली बार के लिए</p>
+      </div>
+      <button id="introClose" class="introclose" type="button" aria-label="बंद करें">✕</button>
+    </div>
+
+    <div id="introStatus" class="introstatus" aria-live="polite"></div>
+
+    <ol class="introsteps">
+      <li>
+        <span class="ic" aria-hidden="true">🎤</span>
+        <div>
+          <b>1. पहले बोलिए या लिखिए</b>
+          <p>नीला 🎤 बटन दबाइए और अपनी भाषा में सेवा का नाम बोलिए — जैसे “मैरिज सर्टिफिकेट”, “राशन कार्ड”, “पेंशन”। बोलने में दिक्कत हो तो नीचे लिखकर खोजिए।</p>
+          <p class="en">Tap the mic and say the service in your language, or type it in the search box.</p>
+        </div>
+      </li>
+      <li>
+        <span class="ic" aria-hidden="true">🤖</span>
+        <div>
+          <b>2. Android फ़ोन पर माइक चालू करें</b>
+          <p>Chrome में पहली बार “Allow” दबाएँ। बाद में चालू करने के लिए: पता बार के 🔒 या ⓘ → Permissions → Microphone → Allow। या फ़ोन की Settings → Apps → Chrome → Permissions → Microphone।</p>
+          <p class="en">Android Chrome: allow the mic prompt; later ☰/⋮ → Settings → Site settings → Microphone → Allow.</p>
+        </div>
+      </li>
+      <li>
+        <span class="ic" aria-hidden="true">🍎</span>
+        <div>
+          <b>3. iPhone / iPad पर माइक चालू करें</b>
+          <p>Settings → Safari → Microphone → “Ask” या “Allow” चुनें (iOS 14.5 या नया)। फिर Safari में माइक दबाने पर “Allow” दबाएँ। पुराने iOS में Safari माइक नहीं देता — लिखकर खोजिए।</p>
+          <p class="en">iPhone: Settings → Safari → Microphone → Allow, then tap Allow in Safari. Older iOS has no mic in Safari — type instead.</p>
+        </div>
+      </li>
+      <li>
+        <span class="ic" aria-hidden="true">💻</span>
+        <div>
+          <b>4. कंप्यूटर पर माइक चालू करें</b>
+          <p>Chrome / Edge में पता बार के 🔒 → Microphone → Allow। Windows की Settings → Privacy → Microphone में भी “Let apps access your microphone” चालू रखें। Firefox में बोलकर खोजना नहीं चलता — Chrome/Edge खोलिए या लिखिए।</p>
+          <p class="en">Desktop Chrome/Edge: address-bar 🔒 → Microphone → Allow. Firefox has no voice input — use Chrome/Edge or type.</p>
+        </div>
+      </li>
+      <li>
+        <span class="ic" aria-hidden="true">🔒</span>
+        <div>
+          <b>5. https या localhost ज़रूरी है</b>
+          <p>माइक सिर्फ़ सुरक्षित पेज पर चलता है। <code>http://192.168…</code> जैसे पते पर माइक नहीं खुलेगा — उस समय लिखकर खोजिए, या https वाला लिंक खोलिए। यह पेज अगर localhost या https पर है तो माइक चलेगा।</p>
+          <p class="en">The mic needs https:// or localhost. On a plain http LAN address, type instead.</p>
+        </div>
+      </li>
+      <li>
+        <span class="ic" aria-hidden="true">🔊</span>
+        <div>
+          <b>6. भाषा और आवाज़</b>
+          <p>ऊपर दाईं ओर अपनी भाषा चुनिए — माइक उसी भाषा में सुनेगा। आवाज़ न आए तो फ़ोन में भाषा की आवाज़ जोड़िए: Android → Settings → System → Languages &amp; input → Text-to-speech output → Google TTS → Install voice data। iPhone → Settings → Accessibility → Spoken Content → Voices → हिन्दी। या ऊपर “आवाज़” menu से दूसरी आवाज़ चुनिए।</p>
+          <p class="en">Pick your language top-right; install a Hindi voice in phone settings if it stays silent, or pick another voice in the “आवाज़” menu.</p>
+        </div>
+      </li>
+      <li>
+        <span class="ic" aria-hidden="true">✅</span>
+        <div>
+          <b>7. जवाब जाँचिए, फिर कागज़ की पूरी लिस्ट</b>
+          <p>ऐप पूछेगा “आपने कहा…” — सही हो तो “हाँ”, गलत हो तो “बदलें”। फिर पूरी कागज़ की लिस्ट, कदम, फ़ीस, दफ़्तर और सिर्फ़ सरकारी लिंक मिलेंगे। “चेकलिस्ट बनाओ” से कई सेवाओं के कागज़ एक लिस्ट में मिल जाते हैं।</p>
+          <p class="en">Confirm what it heard, then read the full list; merge several services into one checklist.</p>
+        </div>
+      </li>
+      <li>
+        <span class="ic" aria-hidden="true">🛡️</span>
+        <div>
+          <b>8. सुरक्षा — कोई डेटा नहीं, कोई फ़ीस नहीं</b>
+          <p>कोई लॉगिन नहीं, कोई फ़ीस नहीं, कुछ भी सेव नहीं होता। लिंक खोलने से पहले चेतावनी आती है और सिर्फ़ <b>.gov.in</b> / <b>.nic.in</b> साइट खुलती है। फ़ॉर्म सिर्फ़ सरकारी साइट पर भरिए — ऐप खुद कुछ नहीं भरता।</p>
+          <p class="en">No login, no fee, nothing stored. Only official gov.in / nic.in links open, after a warning.</p>
+        </div>
+      </li>
+    </ol>
+
+    <p class="introfoot">यह मदद कभी भी ऊपर <b>❓</b> बटन से खोल सकते हैं। <span class="en-inline">Reopen this help any time with ❓.</span></p>
+    <div class="introactions">
+      <button id="introStart" class="actionbtn primary" type="button">समझ गया — शुरू करें</button>
+    </div>
+  </div>
+</div>
+
+<div id="oldBrowser" class="oldbrowser hidden" role="alert">
+  <b>यह ब्राउज़र पुराना है / This browser is too old</b>
+  <p>ऐप के लिए Chrome, Edge, Safari या Samsung Internet का नया संस्करण खोलिए, या किसी दूसरे फ़ोन/कंप्यूटर से खोलिए।</p>
+  <p>Please open this page in a recent Chrome, Edge, Safari or Samsung Internet.</p>
+</div>
+
+<main id="app">
+
+  <!-- ================= HOME ================= -->
+  <section id="home" class="screen active" aria-labelledby="homeTitle">
+    <h1 class="big" id="homeTitle" data-i18n="homeTitle"></h1>
+    <p class="sub" data-i18n="homeSub"></p>
+
+    <div class="micwrap">
+      <button id="micBtn" class="micbtn" type="button">
+        <span class="micicon" aria-hidden="true">🎤</span>
+        <span id="micText" class="mictext" data-i18n="micLabel"></span>
+      </button>
+    </div>
+
+    <div id="interim" class="interim hidden" aria-live="polite"></div>
+    <div id="micHint" class="hint" aria-live="polite"></div>
+
+    <form id="searchForm" class="searchrow" autocomplete="off">
+      <label class="sr-only" for="searchInput">Search</label>
+      <input id="searchInput" type="text" data-i18n-ph="searchPlaceholder">
+      <button id="searchBtn" class="go" type="submit" data-i18n="searchBtn"></button>
+    </form>
+
+    <div id="guessBox" class="guessbox hidden">
+      <h3 id="guessTitle" data-i18n="guessesTitle"></h3>
+      <div id="guessChips" class="chips"></div>
+    </div>
+
+    <div class="quick" id="quickChips"></div>
+
+    <div class="settings">
+      <label class="field" for="stateSel">
+        <span data-i18n="stateLabel"></span>
+        <select id="stateSel"></select>
+      </label>
+      <label class="field" for="voiceSel">
+        <span data-i18n="voiceLabel"></span>
+        <select id="voiceSel"></select>
+      </label>
+    </div>
+    <p id="voiceHint" class="small hidden"></p>
+
+    <div class="popular">
+      <h3 data-i18n="popularTitle"></h3>
+      <div class="plist" id="popularList"></div>
+    </div>
+
+    <div class="screenActions">
+      <button type="button" class="actionbtn ghost" data-act="speak" data-i18n="speakBtn"></button>
+      <button type="button" class="actionbtn ghost" data-act="reset" data-i18n="resetBtn"></button>
+    </div>
+  </section>
+
+  <!-- ================= CONFIRM ================= -->
+  <section id="confirm" class="screen" aria-labelledby="confirmTitle">
+    <button type="button" class="back" data-act="home" data-i18n="backBtn"></button>
+    <h2 id="confirmTitle" data-i18n="confirmTitle"></h2>
+
+    <div class="confirmcard">
+      <div class="label" data-i18n="confirmHeard"></div>
+      <div id="confirmText" class="heard"></div>
+      <div id="confirmDetail" class="detail"></div>
+    </div>
+
+    <div class="chips bigchips">
+      <button type="button" id="yesBtn" class="chip primary" data-i18n="yes"></button>
+      <button type="button" id="editBtn" class="chip" data-i18n="edit"></button>
+    </div>
+
+    <div class="screenActions">
+      <button type="button" class="actionbtn ghost" data-act="speak" data-i18n="speakBtn"></button>
+      <button type="button" class="actionbtn ghost" data-act="reset" data-i18n="resetBtn"></button>
+    </div>
+  </section>
+
+  <!-- ================= SERVICE ================= -->
+  <section id="service" class="screen" aria-labelledby="svcTitle">
+    <button type="button" class="back" data-act="home" data-i18n="backBtn"></button>
+    <div id="svcHeader">
+      <h2 id="svcTitle"></h2>
+      <div id="svcMeta" class="small"></div>
+    </div>
+    <div id="svcBody"></div>
+
+    <div class="screenActions stack">
+      <button type="button" class="actionbtn official" data-act="official" data-i18n="officialBtn"></button>
+      <button type="button" class="actionbtn" data-act="openSelect" data-i18n="checklistBtn"></button>
+      <button type="button" class="actionbtn" data-act="status" data-i18n="statusBtn"></button>
+      <div class="row2">
+        <button type="button" class="actionbtn ghost" data-act="speak" data-i18n="speakBtn"></button>
+        <button type="button" class="actionbtn ghost" data-act="reset" data-i18n="resetBtn"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CHECKLIST SELECT ================= -->
+  <section id="select" class="screen">
+    <button type="button" class="back" data-act="back" data-i18n="backBtn"></button>
+    <h2 data-i18n="selectTitle"></h2>
+    <p class="sub" data-i18n="selectHint"></p>
+    <div id="selectChips" class="chips selectchips"></div>
+    <button type="button" id="makeChecklistBtn" class="actionbtn primary" data-i18n="makeChecklist"></button>
+    <div class="screenActions">
+      <button type="button" class="actionbtn ghost" data-act="speak" data-i18n="speakBtn"></button>
+      <button type="button" class="actionbtn ghost" data-act="reset" data-i18n="resetBtn"></button>
+    </div>
+  </section>
+
+  <!-- ================= CHECKLIST ================= -->
+  <section id="checklist" class="screen">
+    <button type="button" class="back" data-act="back" data-i18n="backBtn"></button>
+    <h2 data-i18n="checklistTitle"></h2>
+    <div id="checklistMeta" class="small"></div>
+    <div id="checklistBody"></div>
+    <button type="button" id="copyBtn" class="actionbtn" data-i18n="copyBtn"></button>
+    <div class="screenActions">
+      <button type="button" class="actionbtn ghost" data-act="speak" data-i18n="speakBtn"></button>
+      <button type="button" class="actionbtn ghost" data-act="reset" data-i18n="resetBtn"></button>
+    </div>
+  </section>
+
+</main>
+
+<button id="fabMic" class="fabmic hidden" type="button" aria-label="Boliye" title="Boliye">🎤</button>
+
+<!-- Status sheet -->
+<div id="statusSheet" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="statusSheetTitle">
+  <div class="sheetcard">
+    <h3 id="statusSheetTitle"></h3>
+    <div id="statusSheetBody"></div>
+    <div class="sheetactions">
+      <a id="statusLink" class="actionbtn official" target="_blank" rel="noopener noreferrer"></a>
+      <button type="button" id="statusClose" class="actionbtn ghost">✕</button>
+    </div>
+  </div>
+</div>
+
+<!-- Mic help sheet: explains, in the chosen language, why the mic did not
+     start and offers a tap-to-choose list instead of a keyboard. -->
+<div id="micSheet" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="micSheetTitle">
+  <div class="sheetcard">
+    <h3 id="micSheetTitle"></h3>
+    <p id="micSheetWhy" class="micsheetwhy"></p>
+    <ol id="micSheetSteps"></ol>
+    <p id="micSheetDebug" class="tiny"></p>
+    <div class="sheetactions">
+      <button type="button" id="micRetryBtn" class="actionbtn primary"></button>
+      <button type="button" id="micPickBtn" class="actionbtn"></button>
+    </div>
+    <div class="micsheetfoot">
+      <button type="button" id="micHelpClose" class="linkbtn" data-i18n="micHelpClose"></button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden" aria-live="polite"></div>
+
+<noscript>
+  <div class="oldbrowser">
+    <b>JavaScript बंद है / JavaScript is off</b>
+    <p>ऐप चलाने के लिए ब्राउज़र में JavaScript चालू कीजिए।</p>
+    <p>Please enable JavaScript to use this app.</p>
+  </div>
+</noscript>
+
+<footer class="foot">
+  <button type="button" class="footbrand" data-act="home" aria-label="Sarkari Sahayak — home">
+    <span aria-hidden="true">🇮🇳</span> Sarkari Sahayak
+  </button>
+  <small>8 states · 10 languages · No data stored · Official gov.in links only</small>
+</footer>
+
+<script>
+/* Tiny Promise for old WebViews (Android 4.x, iOS 7-8, old KaiOS): without it
+   the data loading would fail and typing search would not work at all.
+   Only installed when the browser has no Promise of its own. */
+(function () {
+  if (window.Promise) return;
+  function later(fn) { setTimeout(fn, 0); }
+  function P(executor) {
+    var self = this;
+    self._s = 0; self._v = undefined; self._q = [];
+    function settle(state, value) {
+      if (self._s) return;
+      if (state === 1 && value && typeof value.then === 'function') {
+        try {
+          value.then(function (v) { settle(1, v); }, function (e) { settle(2, e); });
+        } catch (err) { settle(2, err); }
+        return;
+      }
+      self._s = state; self._v = value;
+      later(function () { flush(self); });
+    }
+    function flush(p) {
+      var q = p._q; p._q = [];
+      for (var i = 0; i < q.length; i++) run(p, q[i]);
+    }
+    function run(p, h) {
+      var cb = p._s === 1 ? h.ok : h.bad;
+      if (typeof cb !== 'function') {
+        (p._s === 1 ? h.resolve : h.reject)(p._v);
+        return;
+      }
+      try { h.resolve(cb(p._v)); } catch (err) { h.reject(err); }
+    }
+    self._add = function (h) {
+      if (!self._s) self._q.push(h);
+      else later(function () { run(self, h); });
+    };
+    try {
+      executor(function (v) { settle(1, v); }, function (e) { settle(2, e); });
+    } catch (err) { settle(2, err); }
+  }
+  P.prototype.then = function (ok, bad) {
+    var self = this;
+    return new P(function (resolve, reject) {
+      self._add({ ok: ok, bad: bad, resolve: resolve, reject: reject });
+    });
+  };
+  P.prototype['catch'] = function (bad) { return this.then(null, bad); };
+  P.resolve = function (v) { return new P(function (r) { r(v); }); };
+  P.reject = function (e) { return new P(function (r, j) { j(e); }); };
+  P.all = function (list) {
+    return new P(function (resolve, reject) {
+      var out = [], left = list.length, i;
+      if (!left) return resolve(out);
+      for (i = 0; i < list.length; i++) {
+        (function (idx) {
+          P.resolve(list[idx]).then(function (v) {
+            out[idx] = v;
+            if (--left === 0) resolve(out);
+          }, reject);
+        })(i);
+      }
+    });
+  };
+  window.Promise = P;
+})();
+/* ES5 gate: a browser without JSON/classList cannot run the app at all,
+   so it gets a plain message instead of a half-drawn screen. */
+(function () {
+  var ok = !!(window.Promise && window.JSON && document.querySelector &&
+    window.addEventListener && document.documentElement.classList);
+  if (!ok) {
+    window.__OLD_BROWSER__ = true;
+    var box = document.getElementById('oldBrowser');
+    if (box) box.className = 'oldbrowser';
+  }
+})();
+</script>
+<script src="app.js?v=17"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Free text-to-speech for Sarkari Sahayak. No API key, no subscription.
+# IndicF5 is MIT licensed (AI4Bharat). A GPU is strongly recommended.
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2
+numpy
+soundfile
+torch
+transformers>=4.46

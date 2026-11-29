@@ -1,0 +1,13 @@
+{
+  "name": "sarkari-sahayak",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Voice-first multilingual guide for Indian government certificates",
+  "scripts": {
+    "start": "node server.js",
+    "tts": "python tools/indicf5_server.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
